@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verdikt — signal, located.</title>
+<meta name="description" content="Verdikt scores market signals from 1 to 10 and shows the reasoning behind every number, so founders can act on the signals that matter.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Verdikt home"><img src="mark.svg" alt=""><span class="brand-name">Verdikt</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="how-it-scores.html">How it scores</a></li>
+      <li><a href="story.html">Founder story</a></li>
+      <li><a href="start.html" class="btn btn-primary">Get your score</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Every signal plotted. Every verdict earned.</h1>
+      <p class="lede">Verdikt reads a market signal, scores it from 1 to 10 and shows the reasoning behind the number. Founders stop guessing which news matters and start acting on the signals that do.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="start.html">Get your score</a>
+        <a class="btn btn-ghost" href="how-it-scores.html">See how it scores</a>
+      </div>
+    </div>
+    <div class="sky">
+      <svg viewBox="0 0 680 460" role="group" aria-label="Sample market signals plotted as stars. Select a star to read its verdict.">
+        <polyline class="constellation" points="580,90 300,360 150,220"/>
+        <g class="star verdict-star" tabindex="0" role="button" data-i="0" aria-label="Score 9.4: Xona Space Systems launches a commercial GPS alternative"><circle class="halo" cx="150" cy="220" r="21.9" fill="none" stroke="#FF5A1F" stroke-opacity=".5"/><circle cx="150" cy="220" r="12.9" fill="#FF5A1F"/><text x="169.9" y="224">9.4</text></g><g class="star" tabindex="0" role="button" data-i="1" aria-label="Score 8.1: Seed round for an AI bookkeeping tool built only for dental clinics"><circle class="halo" cx="300" cy="360" r="20.5" fill="none" stroke="#8FD6FF" stroke-opacity=".5"/><circle cx="300" cy="360" r="11.5" fill="#8FD6FF"/><text x="318.5" y="364">8.1</text></g><g class="star" tabindex="0" role="button" data-i="2" aria-label="Score 8.7: Waitlist for an open-source CRM passes 40,000 in a week"><circle class="halo" cx="580" cy="90" r="21.1" fill="none" stroke="#8FD6FF" stroke-opacity=".5"/><circle cx="580" cy="90" r="12.1" fill="#8FD6FF"/><text x="599.1" y="94">8.7</text></g><g class="star" tabindex="0" role="button" data-i="3" aria-label="Score 6.2: Big-box retailer pilots drone delivery in two suburbs"><circle class="halo" cx="480" cy="270" r="18.5" fill="none" stroke="#8FD6FF" stroke-opacity=".5"/><circle cx="480" cy="270" r="9.5" fill="#8FD6FF"/><text x="496.5" y="274">6.2</text></g><g class="star" tabindex="0" role="button" data-i="4" aria-label="Score 7.3: Search interest in heat-pump installers climbs sharply in New England"><circle class="halo" cx="120" cy="400" r="19.7" fill="none" stroke="#8FD6FF" stroke-opacity=".5"/><circle cx="120" cy="400" r="10.7" fill="#8FD6FF"/><text x="137.7" y="404">7.3</text></g><g class="star" tabindex="0" role="button" data-i="5" aria-label="Score 2.4: Note-taking app adds an AI summary button"><circle class="halo" cx="380" cy="70" r="14.5" fill="none" stroke="#C9A6FF" stroke-opacity=".5"/><circle cx="380" cy="70" r="5.5" fill="#C9A6FF"/><text x="392.5" y="74">2.4</text></g><g class="star" tabindex="0" role="button" data-i="6" aria-label="Score 1.6: Crypto token rebrands for the third time this year"><circle class="halo" cx="630" cy="300" r="13.7" fill="none" stroke="#C9A6FF" stroke-opacity=".5"/><circle cx="630" cy="300" r="4.7" fill="#C9A6FF"/><text x="641.7" y="304">1.6</text></g><g class="star" tabindex="0" role="button" data-i="7" aria-label="Score 3.1: Another AI headshot generator raises a pre-seed round"><circle class="halo" cx="90" cy="120" r="15.3" fill="none" stroke="#C9A6FF" stroke-opacity=".5"/><circle cx="90" cy="120" r="6.3" fill="#C9A6FF"/><text x="103.3" y="124">3.1</text></g>
+      </svg>
+      <div class="readout" id="readout" aria-live="polite"></div>
+      <p class="sky-note">Sample signals, scored for illustration. Brighter and larger means a higher score. The line joins the strongest signals and ends at the verdict.</p>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap">
+    <h2>How a signal becomes a verdict</h2>
+    <div class="steps">
+      <div class="step"><span class="step-n">1</span><h3>Paste a signal</h3><p>A headline, a funding announcement, a launch, a trend you noticed. No setup and no integrations.</p></div>
+      <div class="step"><span class="step-n">2</span><h3>Read the reasoning</h3><p>Verdikt explains what the signal means for a founder: the market, the timing and the risk, in plain language.</p></div>
+      <div class="step"><span class="step-n">3</span><h3>Act on the verdict</h3><p>One score from 1 to 10 with the confidence behind it. No hedging, no dashboard to decode.</p></div>
+    </div>
+    <p style="margin-top:32px"><a href="how-it-scores.html">Read the full method</a></p>
+  </div>
+</section>
+
+<section class="rule-top founder-line">
+  <div class="wrap">
+    <figure>
+      <blockquote>“Not close enough to meet, not far enough to leave.”</blockquote>
+      <figcaption>A line from the founder’s own notebook of space poems. Most market signals sit exactly there. Verdikt tells you which ones are worth closing the distance on. <a href="story.html">Read the story</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap cta-band">
+    <h2>Have a signal you can’t stop thinking about?</h2>
+    <a class="btn btn-primary" href="start.html">Get your score</a>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <div class="foot-brand"><img src="mark.svg" alt=""><span>Verdikt</span></div>
+      <div class="tagline">signal, located.</div>
+    </div>
+    <small>Built in Boston by Rama Krishna Reddy Godala. INFO 7375, Northeastern University, 2026.</small>
+  </div>
+</footer>
+<script>
+  (function () {
+    var btn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
+    btn.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? 'Close' : 'Menu';
+    });
+  })();
+</script>
+<script>
+(function () {
+  var data = [{"s": 9.4, "h": "Xona Space Systems launches a commercial GPS alternative", "r": "Addresses a high-stakes vulnerability for autonomous systems and critical infrastructure. Large, underserved market and a clear reason to act now.", "v": true}, {"s": 8.1, "h": "Seed round for an AI bookkeeping tool built only for dental clinics", "r": "Narrow vertical, real pain, proven willingness to pay. A wedge other verticals could copy.", "v": false}, {"s": 8.7, "h": "Waitlist for an open-source CRM passes 40,000 in a week", "r": "Demand is visible before launch. Strong pull from teams priced out of incumbents.", "v": false}, {"s": 6.2, "h": "Big-box retailer pilots drone delivery in two suburbs", "r": "Worth watching, but a two-suburb pilot says little about scale or margins yet.", "v": false}, {"s": 7.3, "h": "Search interest in heat-pump installers climbs sharply in New England", "r": "Real demand shift tied to policy incentives. Strong for service businesses, weaker for software.", "v": false}, {"s": 2.4, "h": "Note-taking app adds an AI summary button", "r": "A feature, not a market. Dozens of products already do this.", "v": false}, {"s": 1.6, "h": "Crypto token rebrands for the third time this year", "r": "Noise. A name change doesn't change the product or the demand.", "v": false}, {"s": 3.1, "h": "Another AI headshot generator raises a pre-seed round", "r": "Crowded category with falling prices. Funding here is momentum, not signal.", "v": false}];
+  var out = document.getElementById('readout');
+  var stars = document.querySelectorAll('.sky .star');
+  function show(i) {
+    var d = data[i];
+    stars.forEach(function (s) { s.classList.toggle('active', +s.dataset.i === i); });
+    out.innerHTML = '<div class="readout-line' + (d.v ? ' is-verdict' : '') + '">SCORE ' + d.s.toFixed(1) + (d.v ? '  //  VERDICT' : '') + '</div>' +
+      '<h3></h3><p></p>';
+    out.querySelector('h3').textContent = d.h;
+    out.querySelector('p').textContent = d.r;
+  }
+  stars.forEach(function (s) {
+    var i = +s.dataset.i;
+    s.addEventListener('mouseenter', function () { show(i); });
+    s.addEventListener('focus', function () { show(i); });
+    s.addEventListener('click', function () { show(i); });
+    s.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(i); } });
+  });
+  var v = data.findIndex(function (d) { return d.v; });
+  show(v);
+})();
+</script>
+</body>
+</html>

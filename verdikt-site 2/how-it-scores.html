@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How it scores — Verdikt</title>
+<meta name="description" content="How Verdikt reads a market signal, reasons about it and returns a 1 to 10 verdict.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Verdikt home"><img src="mark.svg" alt=""><span class="brand-name">Verdikt</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="how-it-scores.html" aria-current="page">How it scores</a></li>
+      <li><a href="story.html">Founder story</a></li>
+      <li><a href="start.html" class="btn btn-primary">Get your score</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>How it scores</h1>
+    <p class="lede">Verdikt answers one question about any market signal: is this worth pursuing for a founder right now? It answers with a number and the reasoning that produced it.</p>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap">
+    <h2>The method</h2>
+    <div class="steps">
+      <div class="step"><span class="step-n">1</span><h3>Read</h3><p>A Gemini model reads the signal you paste in and pulls out who it affects, what changed and how big the opening is.</p></div>
+      <div class="step"><span class="step-n">2</span><h3>Reason</h3><p>It weighs market size, timing and risk, and writes its reasoning in plain language before it commits to a number.</p></div>
+      <div class="step"><span class="step-n">3</span><h3>Rule</h3><p>It returns a score from 1 to 10. The reasoning stays attached, so you can disagree with it, not just accept it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap">
+    <h2>Reading the sky</h2>
+    <p class="lede" style="margin-top:16px">Every score is drawn as a star. Brightness is the score. The colors are part of the product, not decoration.</p>
+    <div class="scale">
+      <table>
+        <thead><tr><th>Score</th><th>How it appears</th><th>What it means</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">1 to 3</td><td><span class="dot" style="width:10px;height:10px;background:#C9A6FF"></span>Faint, nebula violet</td><td>Noise. Interesting to read, not worth acting on.</td></tr>
+          <tr><td class="mono">4 to 7</td><td><span class="dot" style="width:14px;height:14px;background:#8FD6FF"></span>Visible, signal blue</td><td>Worth watching. Note it and wait for a second signal.</td></tr>
+          <tr><td class="mono">8 to 10</td><td><span class="dot" style="width:18px;height:18px;background:#8FD6FF"></span>Bright, joined by a line</td><td>Worth pursuing. The strongest signals connect into a constellation so you can see the pattern.</td></tr>
+          <tr><td class="mono">Highest</td><td><span class="dot" style="width:18px;height:18px;background:#FF5A1F"></span>Ember</td><td>The verdict. Only the single highest-conviction signal on screen turns ember, never more than one.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap two-col">
+    <div>
+      <h2>What we hold ourselves to</h2>
+      <p style="margin-top:18px;color:var(--dim)">Information is abundant. Judgment is scarce. These are the rules that keep Verdikt’s judgment honest.</p>
+    </div>
+    <ul class="plain-list">
+      <li><strong>Judgment over data dumps</strong>A verdict with reasoning beats a pile of matches.</li>
+      <li><strong>Reasoning before the number</strong>The explanation is written first, so the score has to answer to it.</li>
+      <li><strong>Honest about limits</strong>Verdikt reads what you give it. It can’t see private data, and it says so when a signal is too thin to judge.</li>
+      <li><strong>Built for people short on time</strong>Every feature has to save a founder real minutes.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="rule-top">
+  <div class="wrap cta-band">
+    <h2>Try it on a signal of your own.</h2>
+    <a class="btn btn-primary" href="start.html">Get your score</a>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <div class="foot-brand"><img src="mark.svg" alt=""><span>Verdikt</span></div>
+      <div class="tagline">signal, located.</div>
+    </div>
+    <small>Built in Boston by Rama Krishna Reddy Godala. INFO 7375, Northeastern University, 2026.</small>
+  </div>
+</footer>
+<script>
+  (function () {
+    var btn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
+    btn.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? 'Close' : 'Menu';
+    });
+  })();
+</script>
+
+</body>
+</html>

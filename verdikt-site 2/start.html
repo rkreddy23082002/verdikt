@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get your score — Verdikt</title>
+<meta name="description" content="Open the Verdikt tool and score a market signal, or contact the founder.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Verdikt home"><img src="mark.svg" alt=""><span class="brand-name">Verdikt</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="how-it-scores.html">How it scores</a></li>
+      <li><a href="story.html">Founder story</a></li>
+      <li><a href="start.html" class="btn btn-primary" aria-current="page">Get your score</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Get your score</h1>
+    <p class="lede">Paste one market signal. Get a verdict and the reasoning behind it in seconds.</p>
+  </div>
+</section>
+<section style="padding-top:24px">
+  <div class="wrap start-grid">
+    <div class="launch">
+      <h2>Open the Verdikt tool</h2>
+      <p>Opens the live tool in a new tab. Paste a signal and the verdict comes back with its reasoning.</p>
+      <a class="btn btn-primary" href="https://marketmind-scorer-oahs5ooarte3vgrzg8krqb.streamlit.app/" target="_blank" rel="noopener">Open Verdikt</a>
+    </div>
+    <div>
+      <h3>Talk to the founder</h3>
+      <ul class="contact-list">
+        <li><span>Email</span><a href="mailto:godala.r@northeastern.edu">godala.r@northeastern.edu</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ramakrishna-godala" target="_blank" rel="noopener">linkedin.com/in/ramakrishna-godala</a></li>
+        <li><span>Newsletter</span><a href="https://ramakrishnareddygodala.substack.com" target="_blank" rel="noopener">ramakrishnareddygodala.substack.com</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <div class="foot-brand"><img src="mark.svg" alt=""><span>Verdikt</span></div>
+      <div class="tagline">signal, located.</div>
+    </div>
+    <small>Built in Boston by Rama Krishna Reddy Godala. INFO 7375, Northeastern University, 2026.</small>
+  </div>
+</footer>
+<script>
+  (function () {
+    var btn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
+    btn.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? 'Close' : 'Menu';
+    });
+  })();
+</script>
+
+</body>
+</html>

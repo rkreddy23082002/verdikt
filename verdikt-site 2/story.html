@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Founder story — Verdikt</title>
+<meta name="description" content="Why Verdikt is drawn as a night sky: the founder's astronomy poetry and the question that changed the product.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Verdikt home"><img src="mark.svg" alt=""><span class="brand-name">Verdikt</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="how-it-scores.html">How it scores</a></li>
+      <li><a href="story.html" aria-current="page">Founder story</a></li>
+      <li><a href="start.html" class="btn btn-primary">Get your score</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Why Verdikt looks like the night sky</h1>
+  </div>
+</section>
+<section style="padding-top:24px">
+  <div class="wrap">
+    <div class="story">
+      <p>I write short lines about space. Not for anyone. They live in a dated notes file, the way other people keep a journal.</p>
+      <p class="poem">I got excited for being the same.<br>Then I realized you are Hubble and I am James.</p>
+      <p>The lines are never really about planets. They’re about distance: two things that can see each other clearly and still can’t close the gap.</p>
+      <p>Verdikt started somewhere far less poetic, as a class project in Boston. Founders around me were drowning in market news. Funding rounds, launches, waitlists, trend charts. Every one of them could see the signals. Almost none could tell which ones were close enough to matter.</p>
+      <p>The first version scored a headline from 1 to 10 and stopped there. Then a student founder pasted in a real investor update, read the number and asked, “What does this actually mean for me?” A number on its own was just another distant light.</p>
+      <p>So Verdikt draws the line between the lights. Every score shows the reasoning that produced it, and the strongest signals connect into one constellation: a verdict you can act on.</p>
+      <p>For a semester, Verdikt wore navy, green and a checkmark, the way every trustworthy tool looks. Then I reread my own notes file. The night sky was already mine.</p>
+      <p class="signature">Rama Krishna Reddy Godala, founder</p>
+    </div>
+  </div>
+</section>
+<section class="rule-top">
+  <div class="wrap cta-band">
+    <h2>See what your signal looks like.</h2>
+    <a class="btn btn-primary" href="start.html">Get your score</a>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <div class="foot-brand"><img src="mark.svg" alt=""><span>Verdikt</span></div>
+      <div class="tagline">signal, located.</div>
+    </div>
+    <small>Built in Boston by Rama Krishna Reddy Godala. INFO 7375, Northeastern University, 2026.</small>
+  </div>
+</footer>
+<script>
+  (function () {
+    var btn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
+    btn.addEventListener('click', function () {
+      var open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? 'Close' : 'Menu';
+    });
+  })();
+</script>
+
+</body>
+</html>
